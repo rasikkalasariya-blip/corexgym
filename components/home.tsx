@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ArrowDown, BadgeCheck, CalendarCheck, Clock, Dumbbell, HeartHandshake, ListChecks, Plus, ShieldCheck, SlidersHorizontal, Sparkles, Users } from 'lucide-react';
 import { HomeCalculator, HomeGallery, HomePricing, HomeSchedule, HomeStories } from './home-widgets';
+import HeroPointer from './hero-pointer';
 import { Closing, Cta, Heading, HeroPhoto, JsonLd, Photo, PhotoCard } from './ui';
 import { catalog, classes, coaches, demo, posts, pricing, scheduleDays, testimonial } from '@/lib/server';
 import { faqs } from '@/lib/content';
@@ -66,6 +67,7 @@ export default function Home() {
   return <>
     <section id="hero" className="hero">
       <div className="hero-media"><HeroPhoto alt="Athlete training with battle ropes in a dark gym" /></div>
+      <HeroPointer />
       <div className="wrap hero-inner">
         <div className="hero-copy">
           <p className="eyebrow"><span className="desktop-copy">Your Body. Your Rules. Your Transformation.</span><span className="mobile-copy">Your Body. Your Rules.</span></p>
