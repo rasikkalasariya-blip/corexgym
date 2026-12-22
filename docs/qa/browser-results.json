@@ -1,0 +1,19 @@
+{
+  "passed": [
+    "All requested pages and representative details render and expose one h1",
+    "Homepage CTA saves a valid trial and offers a calendar event",
+    "Trial requests are idempotent and invalid dates fail without persistence",
+    "Program and article filters, trainer profiles and FAQ links work",
+    "Calculator matches expected output and preserves values across unit conversions",
+    "Annual checkout reconciles price and retries without activation or duplicate rows",
+    "Class filtering, reservation, cancellation and capacity are backed by storage",
+    "Gallery dialog, transformation slider and contact form work",
+    "Protected membership, signed-in role checks, one-use reset and admin export",
+    "Mobile navigation and keyboard dismissal",
+    "Offscreen homepage controls work after scrolling on mobile",
+    "All primary layouts fit eleven viewport widths",
+    "Home screenshots captured at 390, 768, 1280 and 1440 pixels"
+  ],
+  "errors": [],
+  "badResponses": []
+}

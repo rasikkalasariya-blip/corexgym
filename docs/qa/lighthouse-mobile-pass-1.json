@@ -1,0 +1,189 @@
+{
+  "version": "13.9.1",
+  "fetchTime": "2026-12-21T16:19:02.462Z",
+  "viewport": "Simulated mobile",
+  "scores": {
+    "performance": 84,
+    "accessibility": 97,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 2881.80968,
+      "display": "2.9 s"
+    },
+    "first-contentful-paint": {
+      "value": 1116.1769599999998,
+      "display": "1.1 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "display": "0"
+    },
+    "total-blocking-time": {
+      "value": 431.4115200000001,
+      "display": "430 ms"
+    },
+    "speed-index": {
+      "value": 2066.3489485288555,
+      "display": "2.1 s"
+    }
+  },
+  "failed": [
+    "mainthread-work-breakdown",
+    "color-contrast",
+    "bf-cache",
+    "network-dependency-tree-insight"
+  ],
+  "longTasks": [
+    {
+      "url": "http://localhost:4317/_next/static/chunks/3b2e2hlmp0878.js",
+      "duration": 395,
+      "startTime": 3971.26544
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 206,
+      "startTime": 1287.08848
+    },
+    {
+      "url": "Unattributable",
+      "duration": 189.9999999999999,
+      "startTime": 907.08848
+    },
+    {
+      "url": "Unattributable",
+      "duration": 140,
+      "startTime": 1097.08848
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 85,
+      "startTime": 4542.26544
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 65,
+      "startTime": 4366.26544
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 64,
+      "startTime": 4478.26544
+    }
+  ],
+  "mainThread": [
+    {
+      "group": "scriptEvaluation",
+      "groupLabel": "Script Evaluation",
+      "duration": 1012.3039999999961
+    },
+    {
+      "group": "other",
+      "groupLabel": "Other",
+      "duration": 709.4360000000001
+    },
+    {
+      "group": "styleLayout",
+      "groupLabel": "Style & Layout",
+      "duration": 491.5280000000002
+    },
+    {
+      "group": "scriptParseCompile",
+      "groupLabel": "Script Parsing & Compilation",
+      "duration": 129.096
+    },
+    {
+      "group": "parseHTML",
+      "groupLabel": "Parse HTML & CSS",
+      "duration": 77.71199999999999
+    },
+    {
+      "group": "paintCompositeRender",
+      "groupLabel": "Rendering",
+      "duration": 42.848000000000006
+    }
+  ],
+  "scriptBootup": [
+    {
+      "url": "http://localhost:4317/",
+      "total": 723.6480000000001,
+      "scripting": 26.871999999999996,
+      "scriptParseCompile": 31.004
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "total": 637.9160000000003,
+      "scripting": 554.1920000000002,
+      "scriptParseCompile": 44.480000000000004
+    },
+    {
+      "url": "Unattributable",
+      "total": 602.9360000000013,
+      "scripting": 0.9200000000000003,
+      "scriptParseCompile": 0
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/3b2e2hlmp0878.js",
+      "total": 385.6240000000002,
+      "scripting": 383.3520000000002,
+      "scriptParseCompile": 1.5839999999999999
+    }
+  ],
+  "resources": [
+    {
+      "resourceType": "total",
+      "label": "Total",
+      "requestCount": 21,
+      "transferSize": 432158
+    },
+    {
+      "resourceType": "image",
+      "label": "Image",
+      "requestCount": 7,
+      "transferSize": 166356
+    },
+    {
+      "resourceType": "script",
+      "label": "Script",
+      "requestCount": 8,
+      "transferSize": 162701
+    },
+    {
+      "resourceType": "font",
+      "label": "Font",
+      "requestCount": 3,
+      "transferSize": 70844
+    },
+    {
+      "resourceType": "document",
+      "label": "Document",
+      "requestCount": 1,
+      "transferSize": 23074
+    },
+    {
+      "resourceType": "stylesheet",
+      "label": "Stylesheet",
+      "requestCount": 1,
+      "transferSize": 8443
+    },
+    {
+      "resourceType": "other",
+      "label": "Other",
+      "requestCount": 1,
+      "transferSize": 740
+    },
+    {
+      "resourceType": "media",
+      "label": "Media",
+      "requestCount": 0,
+      "transferSize": 0
+    },
+    {
+      "resourceType": "third-party",
+      "label": "Third-party",
+      "requestCount": 0,
+      "transferSize": 0
+    }
+  ]
+}

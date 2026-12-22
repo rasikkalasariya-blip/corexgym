@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.next-test/
+*.tsbuildinfo
+.env*
+!.env.example
+.data/
+.npm-cache/
+.audit*
+stitch_corexgym_digital_experience_platform/
+

@@ -1,0 +1,697 @@
+{
+  "version": "13.9.1",
+  "fetchTime": "2026-12-21T16:23:01.195Z",
+  "viewport": "Simulated mobile",
+  "scores": {
+    "performance": 81,
+    "accessibility": 97,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 1416.0140000000001,
+      "display": "1.4 s"
+    },
+    "first-contentful-paint": {
+      "value": 966.0140000000001,
+      "display": "1.0 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "display": "0"
+    },
+    "total-blocking-time": {
+      "value": 830.5,
+      "display": "830 ms"
+    },
+    "speed-index": {
+      "value": 1766.5018033248534,
+      "display": "1.8 s"
+    }
+  },
+  "failed": [
+    "mainthread-work-breakdown",
+    "color-contrast",
+    "bf-cache",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ],
+  "longTasks": [
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 490,
+      "startTime": 3732.0280000000002
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 446,
+      "startTime": 1037.007
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 165,
+      "startTime": 1610.007
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 127,
+      "startTime": 1483.007
+    },
+    {
+      "url": "Unattributable",
+      "duration": 107,
+      "startTime": 835.0070000000001
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 76,
+      "startTime": 4332.028
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 61,
+      "startTime": 4271.028
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 52,
+      "startTime": 985.0070000000001
+    }
+  ],
+  "mainThread": [
+    {
+      "group": "styleLayout",
+      "groupLabel": "Style & Layout",
+      "duration": 1448.4920000000002
+    },
+    {
+      "group": "scriptEvaluation",
+      "groupLabel": "Script Evaluation",
+      "duration": 999.4079999999915
+    },
+    {
+      "group": "other",
+      "groupLabel": "Other",
+      "duration": 608.5480000000005
+    },
+    {
+      "group": "scriptParseCompile",
+      "groupLabel": "Script Parsing & Compilation",
+      "duration": 132.98400000000004
+    },
+    {
+      "group": "parseHTML",
+      "groupLabel": "Parse HTML & CSS",
+      "duration": 81.09600000000005
+    },
+    {
+      "group": "paintCompositeRender",
+      "groupLabel": "Rendering",
+      "duration": 61.780000000000015
+    }
+  ],
+  "scriptBootup": [
+    {
+      "url": "http://localhost:4317/",
+      "total": 1783.5520000000004,
+      "scripting": 52.164,
+      "scriptParseCompile": 32.236000000000004
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "total": 944.6319999999937,
+      "scripting": 890.4839999999938,
+      "scriptParseCompile": 41.464
+    },
+    {
+      "url": "Unattributable",
+      "total": 458.3840000000004,
+      "scripting": 0.7680000000000002,
+      "scriptParseCompile": 0
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1ib9wa53olj9k.js",
+      "total": 73.36,
+      "scripting": 22.32,
+      "scriptParseCompile": 35.1
+    }
+  ],
+  "resources": [
+    {
+      "resourceType": "total",
+      "label": "Total",
+      "requestCount": 21,
+      "transferSize": 437235
+    },
+    {
+      "resourceType": "image",
+      "label": "Image",
+      "requestCount": 7,
+      "transferSize": 170801
+    },
+    {
+      "resourceType": "script",
+      "label": "Script",
+      "requestCount": 8,
+      "transferSize": 162957
+    },
+    {
+      "resourceType": "font",
+      "label": "Font",
+      "requestCount": 3,
+      "transferSize": 70844
+    },
+    {
+      "resourceType": "document",
+      "label": "Document",
+      "requestCount": 1,
+      "transferSize": 23427
+    },
+    {
+      "resourceType": "stylesheet",
+      "label": "Stylesheet",
+      "requestCount": 1,
+      "transferSize": 8466
+    },
+    {
+      "resourceType": "other",
+      "label": "Other",
+      "requestCount": 1,
+      "transferSize": 740
+    },
+    {
+      "resourceType": "media",
+      "label": "Media",
+      "requestCount": 0,
+      "transferSize": 0
+    },
+    {
+      "resourceType": "third-party",
+      "label": "Third-party",
+      "requestCount": 0,
+      "transferSize": 0
+    }
+  ],
+  "lcpBreakdown": [
+    {
+      "type": "table",
+      "headings": [
+        {
+          "key": "label",
+          "valueType": "text",
+          "label": "Subpart"
+        },
+        {
+          "key": "duration",
+          "valueType": "ms",
+          "label": "Duration"
+        }
+      ],
+      "items": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 148.902
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 53.268
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 64.07
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 419.035
+        }
+      ]
+    },
+    {
+      "type": "node",
+      "lhId": "page-0-IMG",
+      "path": "1,HTML,1,BODY,4,MAIN,0,SECTION,0,DIV,0,IMG",
+      "selector": "main#main > section#hero > div.hero-media > img.photo",
+      "boundingRect": {
+        "top": 97,
+        "bottom": 321,
+        "left": 0,
+        "right": 412,
+        "width": 412,
+        "height": 224
+      },
+      "snippet": "<img class=\"photo hero-photo\" src=\"http://localhost:4317/images/hero-768.webp\" alt=\"Athlete training with battle ropes in a dark gym\" srcset=\"/images/hero-480.webp 480w, /images/hero-768.webp 768w, /images/hero-1024.…\" sizes=\"100vw\" fetchpriority=\"high\" loading=\"eager\" decoding=\"async\">",
+      "nodeLabel": "Athlete training with battle ropes in a dark gym"
+    }
+  ],
+  "contrast": [
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-0-P",
+        "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV,0,P",
+        "selector": "div.wrap > div.stories-grid > div.panel > p.eyebrow",
+        "boundingRect": {
+          "top": 6080,
+          "bottom": 6096,
+          "left": 41,
+          "right": 371,
+          "width": 330,
+          "height": 17
+        },
+        "snippet": "<p class=\"eyebrow\">",
+        "nodeLabel": "div.wrap > div.stories-grid > div.panel > p.eyebrow",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.07 (foreground color: #c42a34, background color: #171b20, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-1-DIV",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV",
+              "selector": "section#transformations > div.wrap > div.stories-grid > div.panel",
+              "boundingRect": {
+                "top": 6055,
+                "bottom": 6456,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 401
+              },
+              "snippet": "<div class=\"panel story-text\" aria-live=\"polite\">",
+              "nodeLabel": "Previous story"
+            }
+          },
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-2-SECTION",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION",
+              "selector": "body > main#main > section#transformations",
+              "boundingRect": {
+                "top": 5670,
+                "bottom": 6503,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 833
+              },
+              "snippet": "<section id=\"transformations\" class=\"section alternate\">",
+              "nodeLabel": "Illustrative transformation stories"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-3-P",
+        "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV,2,P",
+        "selector": "div.wrap > div.stories-grid > div.panel > p",
+        "boundingRect": {
+          "top": 6183,
+          "bottom": 6258,
+          "left": 41,
+          "right": 371,
+          "width": 330,
+          "height": 74
+        },
+        "snippet": "<p>",
+        "nodeLabel": "div.wrap > div.stories-grid > div.panel > p",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.05 (foreground color: #757b84, background color: #171b20, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-1-DIV",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV",
+              "selector": "section#transformations > div.wrap > div.stories-grid > div.panel",
+              "boundingRect": {
+                "top": 6055,
+                "bottom": 6456,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 401
+              },
+              "snippet": "<div class=\"panel story-text\" aria-live=\"polite\">",
+              "nodeLabel": "Previous story"
+            }
+          },
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-2-SECTION",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION",
+              "selector": "body > main#main > section#transformations",
+              "boundingRect": {
+                "top": 5670,
+                "bottom": 6503,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 833
+              },
+              "snippet": "<section id=\"transformations\" class=\"section alternate\">",
+              "nodeLabel": "Illustrative transformation stories"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-4-P",
+        "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV,3,P",
+        "selector": "div.wrap > div.stories-grid > div.panel > p.microcopy",
+        "boundingRect": {
+          "top": 6272,
+          "bottom": 6311,
+          "left": 41,
+          "right": 371,
+          "width": 330,
+          "height": 39
+        },
+        "snippet": "<p class=\"microcopy\">",
+        "nodeLabel": "div.wrap > div.stories-grid > div.panel > p.microcopy",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.05 (foreground color: #757b84, background color: #171b20, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-1-DIV",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV",
+              "selector": "section#transformations > div.wrap > div.stories-grid > div.panel",
+              "boundingRect": {
+                "top": 6055,
+                "bottom": 6456,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 401
+              },
+              "snippet": "<div class=\"panel story-text\" aria-live=\"polite\">",
+              "nodeLabel": "Previous story"
+            }
+          },
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-2-SECTION",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION",
+              "selector": "body > main#main > section#transformations",
+              "boundingRect": {
+                "top": 5670,
+                "bottom": 6503,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 833
+              },
+              "snippet": "<section id=\"transformations\" class=\"section alternate\">",
+              "nodeLabel": "Illustrative transformation stories"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-5-SPAN",
+        "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV,4,DIV,1,SPAN",
+        "selector": "div.stories-grid > div.panel > div.actions > span.slide-counter",
+        "boundingRect": {
+          "top": 6337,
+          "bottom": 6357,
+          "left": 99,
+          "right": 122,
+          "width": 23,
+          "height": 20
+        },
+        "snippet": "<span class=\"slide-counter\">",
+        "nodeLabel": "div.stories-grid > div.panel > div.actions > span.slide-counter",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.05 (foreground color: #757b84, background color: #171b20, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-1-DIV",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV",
+              "selector": "section#transformations > div.wrap > div.stories-grid > div.panel",
+              "boundingRect": {
+                "top": 6055,
+                "bottom": 6456,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 401
+              },
+              "snippet": "<div class=\"panel story-text\" aria-live=\"polite\">",
+              "nodeLabel": "Previous story"
+            }
+          },
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-2-SECTION",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION",
+              "selector": "body > main#main > section#transformations",
+              "boundingRect": {
+                "top": 5670,
+                "bottom": 6503,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 833
+              },
+              "snippet": "<section id=\"transformations\" class=\"section alternate\">",
+              "nodeLabel": "Illustrative transformation stories"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-6-A",
+        "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV,5,A",
+        "selector": "div.wrap > div.stories-grid > div.panel > a.button",
+        "boundingRect": {
+          "top": 6383,
+          "bottom": 6431,
+          "left": 41,
+          "right": 371,
+          "width": 330,
+          "height": 48
+        },
+        "snippet": "<a class=\"button text\" data-cta=\"content\" href=\"/transformations\">",
+        "nodeLabel": "div.wrap > div.stories-grid > div.panel > a.button",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.07 (foreground color: #c42a34, background color: #171b20, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-1-DIV",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION,1,DIV,1,DIV,1,DIV",
+              "selector": "section#transformations > div.wrap > div.stories-grid > div.panel",
+              "boundingRect": {
+                "top": 6055,
+                "bottom": 6456,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 401
+              },
+              "snippet": "<div class=\"panel story-text\" aria-live=\"polite\">",
+              "nodeLabel": "Previous story"
+            }
+          },
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-2-SECTION",
+              "path": "1,HTML,1,BODY,4,MAIN,6,SECTION",
+              "selector": "body > main#main > section#transformations",
+              "boundingRect": {
+                "top": 5670,
+                "bottom": 6503,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 833
+              },
+              "snippet": "<section id=\"transformations\" class=\"section alternate\">",
+              "nodeLabel": "Illustrative transformation stories"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-7-P",
+        "path": "1,HTML,1,BODY,4,MAIN,7,SECTION,1,DIV,3,DIV,0,P",
+        "selector": "section#schedule > div.wrap > div.schedule-list > p.panel",
+        "boundingRect": {
+          "top": 6830,
+          "bottom": 6904,
+          "left": 16,
+          "right": 396,
+          "width": 380,
+          "height": 75
+        },
+        "snippet": "<p class=\"panel\">",
+        "nodeLabel": "section#schedule > div.wrap > div.schedule-list > p.panel",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #737981, background color: #15181e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-8-SPAN",
+        "path": "1,HTML,1,BODY,4,MAIN,9,SECTION,1,DIV,2,DIV,0,ARTICLE,2,P,1,SPAN",
+        "selector": "div.grid > article.panel > p.price > span",
+        "boundingRect": {
+          "top": 9474,
+          "bottom": 9492,
+          "left": 109,
+          "right": 161,
+          "width": 51,
+          "height": 18
+        },
+        "snippet": "<span>",
+        "nodeLabel": "div.grid > article.panel > p.price > span",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.12 (foreground color: #777d86, background color: #181c22, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-9-ARTICLE",
+              "path": "1,HTML,1,BODY,4,MAIN,9,SECTION,1,DIV,2,DIV,0,ARTICLE",
+              "selector": "section#pricing > div.wrap > div.grid > article.panel",
+              "boundingRect": {
+                "top": 9333,
+                "bottom": 9704,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 371
+              },
+              "snippet": "<article class=\"panel price-card\">",
+              "nodeLabel": "section#pricing > div.wrap > div.grid > article.panel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-10-SPAN",
+        "path": "1,HTML,1,BODY,4,MAIN,9,SECTION,1,DIV,2,DIV,1,ARTICLE,3,P,1,SPAN",
+        "selector": "div.grid > article.panel > p.price > span",
+        "boundingRect": {
+          "top": 9057,
+          "bottom": 9075,
+          "left": 128,
+          "right": 179,
+          "width": 51,
+          "height": 18
+        },
+        "snippet": "<span>",
+        "nodeLabel": "div.grid > article.panel > p.price > span",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.81 (foreground color: #797f89, background color: #20252d, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-11-ARTICLE",
+              "path": "1,HTML,1,BODY,4,MAIN,9,SECTION,1,DIV,2,DIV,1,ARTICLE",
+              "selector": "section#pricing > div.wrap > div.grid > article.panel",
+              "boundingRect": {
+                "top": 8892,
+                "bottom": 9317,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 425
+              },
+              "snippet": "<article class=\"panel price-card recommended\">",
+              "nodeLabel": "section#pricing > div.wrap > div.grid > article.panel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "2-12-SPAN",
+        "path": "1,HTML,1,BODY,4,MAIN,9,SECTION,1,DIV,2,DIV,2,ARTICLE,2,P,1,SPAN",
+        "selector": "div.grid > article.panel > p.price > span",
+        "boundingRect": {
+          "top": 9861,
+          "bottom": 9879,
+          "left": 140,
+          "right": 191,
+          "width": 51,
+          "height": 18
+        },
+        "snippet": "<span>",
+        "nodeLabel": "div.grid > article.panel > p.price > span",
+        "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.12 (foreground color: #777d86, background color: #181c22, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "relatedNode": {
+              "type": "node",
+              "lhId": "2-13-ARTICLE",
+              "path": "1,HTML,1,BODY,4,MAIN,9,SECTION,1,DIV,2,DIV,2,ARTICLE",
+              "selector": "section#pricing > div.wrap > div.grid > article.panel",
+              "boundingRect": {
+                "top": 9720,
+                "bottom": 10121,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 401
+              },
+              "snippet": "<article class=\"panel price-card\">",
+              "nodeLabel": "section#pricing > div.wrap > div.grid > article.panel"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

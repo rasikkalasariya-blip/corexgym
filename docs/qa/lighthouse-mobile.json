@@ -1,0 +1,39 @@
+{
+  "version": "13.9.1",
+  "fetchTime": "2026-12-21T15:52:01.519Z",
+  "viewport": "Simulated mobile",
+  "scores": {
+    "performance": 69,
+    "accessibility": 100,
+    "seo": 69
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 3000.331,
+      "display": "3.0 s"
+    },
+    "first-contentful-paint": {
+      "value": 991.5540000000001,
+      "display": "1.0 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "display": "0"
+    },
+    "total-blocking-time": {
+      "value": 1383.723,
+      "display": "1,380 ms"
+    },
+    "speed-index": {
+      "value": 2210.8333100470945,
+      "display": "2.2 s"
+    }
+  },
+  "failed": [
+    "mainthread-work-breakdown",
+    "is-crawlable",
+    "bf-cache",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ]
+}

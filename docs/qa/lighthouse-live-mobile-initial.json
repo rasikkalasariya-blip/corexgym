@@ -1,0 +1,111 @@
+{
+  "version": "13.9.1",
+  "fetchTime": "2026-12-21T15:55:32.112Z",
+  "viewport": "Simulated mobile",
+  "scores": {
+    "performance": 88,
+    "accessibility": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 1523.6885,
+      "display": "1.5 s"
+    },
+    "first-contentful-paint": {
+      "value": 1523.6885,
+      "display": "1.5 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "display": "0"
+    },
+    "total-blocking-time": {
+      "value": 454,
+      "display": "450 ms"
+    },
+    "speed-index": {
+      "value": 1897.8896530040088,
+      "display": "1.9 s"
+    }
+  },
+  "failed": [
+    "mainthread-work-breakdown",
+    "bf-cache",
+    "network-dependency-tree-insight"
+  ],
+  "longTasks": [
+    {
+      "url": "http://localhost:4317/",
+      "duration": 700,
+      "startTime": 979.6885
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1oyrxi90x4jw8.js",
+      "duration": 432,
+      "startTime": 4441.754
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1ib9wa53olj9k.js",
+      "duration": 236,
+      "startTime": 3683.0655
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/12g4414_g8sw9.js",
+      "duration": 131,
+      "startTime": 4310.754
+    },
+    {
+      "url": "Unattributable",
+      "duration": 113,
+      "startTime": 777.6885
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/12g4414_g8sw9.js",
+      "duration": 79,
+      "startTime": 5036.754
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/12g4414_g8sw9.js",
+      "duration": 68,
+      "startTime": 4923.754
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/12g4414_g8sw9.js",
+      "duration": 50,
+      "startTime": 4873.754
+    }
+  ],
+  "mainThread": [
+    {
+      "group": "styleLayout",
+      "groupLabel": "Style & Layout",
+      "duration": 1769.3359999999993
+    },
+    {
+      "group": "scriptEvaluation",
+      "groupLabel": "Script Evaluation",
+      "duration": 1062.3799999999933
+    },
+    {
+      "group": "other",
+      "groupLabel": "Other",
+      "duration": 815.6559999999953
+    },
+    {
+      "group": "scriptParseCompile",
+      "groupLabel": "Script Parsing & Compilation",
+      "duration": 202.71600000000007
+    },
+    {
+      "group": "paintCompositeRender",
+      "groupLabel": "Rendering",
+      "duration": 197.6920000000003
+    },
+    {
+      "group": "parseHTML",
+      "groupLabel": "Parse HTML & CSS",
+      "duration": 95.31199999999998
+    }
+  ]
+}

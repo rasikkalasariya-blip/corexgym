@@ -1,0 +1,263 @@
+{
+  "version": "13.9.1",
+  "fetchTime": "2026-12-21T16:34:08.686Z",
+  "viewport": "Simulated mobile",
+  "scores": {
+    "performance": 75,
+    "accessibility": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 1537.0520000000001,
+      "display": "1.5 s"
+    },
+    "first-contentful-paint": {
+      "value": 1087.0520000000001,
+      "display": "1.1 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "display": "0"
+    },
+    "total-blocking-time": {
+      "value": 1295.9999999999998,
+      "display": "1,300 ms"
+    },
+    "speed-index": {
+      "value": 1974.7149847926923,
+      "display": "2.0 s"
+    }
+  },
+  "failed": [
+    "mainthread-work-breakdown",
+    "bootup-time",
+    "bf-cache",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ],
+  "longTasks": [
+    {
+      "url": "http://localhost:4317/",
+      "duration": 669,
+      "startTime": 1170.526
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/3b2e2hlmp0878.js",
+      "duration": 470,
+      "startTime": 4036.1040000000003
+    },
+    {
+      "url": "Unattributable",
+      "duration": 278,
+      "startTime": 2178.526
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 156,
+      "startTime": 4726.104
+    },
+    {
+      "url": "Unattributable",
+      "duration": 152,
+      "startTime": 928.5260000000001
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 125,
+      "startTime": 1839.526
+    },
+    {
+      "url": "http://localhost:4317/",
+      "duration": 112.99999999999977,
+      "startTime": 1964.526
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "duration": 100,
+      "startTime": 4626.104
+    }
+  ],
+  "mainThread": [
+    {
+      "group": "styleLayout",
+      "groupLabel": "Style & Layout",
+      "duration": 1797.6560000000002
+    },
+    {
+      "group": "scriptEvaluation",
+      "groupLabel": "Script Evaluation",
+      "duration": 1251.8119999999935
+    },
+    {
+      "group": "other",
+      "groupLabel": "Other",
+      "duration": 917.228
+    },
+    {
+      "group": "scriptParseCompile",
+      "groupLabel": "Script Parsing & Compilation",
+      "duration": 200.476
+    },
+    {
+      "group": "parseHTML",
+      "groupLabel": "Parse HTML & CSS",
+      "duration": 77.80800000000006
+    },
+    {
+      "group": "paintCompositeRender",
+      "groupLabel": "Rendering",
+      "duration": 54.40000000000002
+    }
+  ],
+  "scriptBootup": [
+    {
+      "url": "http://localhost:4317/",
+      "total": 2132.9360000000006,
+      "scripting": 41.20399999999999,
+      "scriptParseCompile": 37.068000000000005
+    },
+    {
+      "url": "Unattributable",
+      "total": 736.4600000000003,
+      "scripting": 0.8400000000000003,
+      "scriptParseCompile": 0
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1w998bag4a2ul.js",
+      "total": 689.7759999999988,
+      "scripting": 618.9439999999988,
+      "scriptParseCompile": 60.104
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/3b2e2hlmp0878.js",
+      "total": 472.8,
+      "scripting": 470.548,
+      "scriptParseCompile": 1.444
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/1ib9wa53olj9k.js",
+      "total": 88.804,
+      "scripting": 20.468,
+      "scriptParseCompile": 51.544000000000004
+    },
+    {
+      "url": "http://localhost:4317/_next/static/chunks/2j_rned9rmxm5.js",
+      "total": 62.94800000000002,
+      "scripting": 57.37600000000002,
+      "scriptParseCompile": 4.024
+    }
+  ],
+  "resources": [
+    {
+      "resourceType": "total",
+      "label": "Total",
+      "requestCount": 21,
+      "transferSize": 437269
+    },
+    {
+      "resourceType": "image",
+      "label": "Image",
+      "requestCount": 7,
+      "transferSize": 170801
+    },
+    {
+      "resourceType": "script",
+      "label": "Script",
+      "requestCount": 8,
+      "transferSize": 163105
+    },
+    {
+      "resourceType": "font",
+      "label": "Font",
+      "requestCount": 3,
+      "transferSize": 70844
+    },
+    {
+      "resourceType": "document",
+      "label": "Document",
+      "requestCount": 1,
+      "transferSize": 23281
+    },
+    {
+      "resourceType": "stylesheet",
+      "label": "Stylesheet",
+      "requestCount": 1,
+      "transferSize": 8498
+    },
+    {
+      "resourceType": "other",
+      "label": "Other",
+      "requestCount": 1,
+      "transferSize": 740
+    },
+    {
+      "resourceType": "media",
+      "label": "Media",
+      "requestCount": 0,
+      "transferSize": 0
+    },
+    {
+      "resourceType": "third-party",
+      "label": "Third-party",
+      "requestCount": 0,
+      "transferSize": 0
+    }
+  ],
+  "lcpBreakdown": [
+    {
+      "type": "table",
+      "headings": [
+        {
+          "key": "label",
+          "valueType": "text",
+          "label": "Subpart"
+        },
+        {
+          "key": "duration",
+          "valueType": "ms",
+          "label": "Duration"
+        }
+      ],
+      "items": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 181.849
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 56.718
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 98.74099996948242
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 485.8700000305176
+        }
+      ]
+    },
+    {
+      "type": "node",
+      "lhId": "page-0-IMG",
+      "path": "1,HTML,1,BODY,4,MAIN,0,SECTION,0,DIV,0,IMG",
+      "selector": "main#main > section#hero > div.hero-media > img.photo",
+      "boundingRect": {
+        "top": 97,
+        "bottom": 321,
+        "left": 0,
+        "right": 412,
+        "width": 412,
+        "height": 224
+      },
+      "snippet": "<img class=\"photo hero-photo\" src=\"http://localhost:4317/images/hero-768.webp\" alt=\"Athlete training with battle ropes in a dark gym\" srcset=\"/images/hero-480.webp 480w, /images/hero-768.webp 768w, /images/hero-1024.…\" sizes=\"100vw\" fetchpriority=\"high\" loading=\"eager\" decoding=\"async\">",
+      "nodeLabel": "Athlete training with battle ropes in a dark gym"
+    }
+  ],
+  "contrast": []
+}
