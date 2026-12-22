@@ -27,8 +27,13 @@ export type Business = {
 };
 
 export function edited<T extends object>(collection: string, id: string, fallback: T): T {
-  const row = db().prepare('SELECT value FROM content WHERE collection=? AND id=?').get(collection, id);
-  return row ? { ...fallback, ...JSON.parse(String(row.value)) } : fallback;
+  try {
+    const row = db().prepare('SELECT value FROM content WHERE collection=? AND id=?').get(collection, id);
+    return row ? { ...fallback, ...JSON.parse(String(row.value)) } : fallback;
+  } catch (error) {
+    console.error('Database unavailable while reading content:', error);
+    return fallback;
+  }
 }
 
 export function businessSettings(): Business {
