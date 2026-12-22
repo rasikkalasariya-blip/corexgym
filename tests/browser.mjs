@@ -327,6 +327,60 @@ try {
     }
   });
 
+  await step('Motion appears on mobile and interior pages and respects reduced motion', async () => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    try {
+      await page.goto(url);
+      assert.equal(await page.locator('h1').evaluate(el => getComputedStyle(el).animationName), 'motion-heading');
+      if (await page.evaluate(() => CSS.supports('animation-timeline: view()'))) {
+        assert.equal(await page.locator('.hero-photo').evaluate(el => getComputedStyle(el).animationName), 'motion-mobile-hero');
+        const progress = () => page.locator('.site-header').evaluate(el => getComputedStyle(el, '::after').scale);
+        const start = await progress();
+        await page.locator('#goals').scrollIntoViewIfNeeded();
+        await page.waitForFunction(value => getComputedStyle(document.querySelector('.site-header'), '::after').scale !== value, start);
+        assert.equal(await page.locator('.photo-card').first().evaluate(el => getComputedStyle(el).animationName), 'motion-reveal');
+        assert.equal(await page.locator('#calculator .section-heading > .eyebrow').evaluate(el => getComputedStyle(el).animationName), 'motion-type');
+      }
+      await page.goto(url + '/programs');
+      assert.equal(await page.locator('h1').evaluate(el => getComputedStyle(el).animationName), 'motion-heading');
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      assert.equal(await page.locator('h1').evaluate(el => getComputedStyle(el).animationName), 'none');
+    } finally {
+      await page.emulateMedia({ reducedMotion: 'no-preference' });
+    }
+  });
+
+  await step('Desktop hero raises a tile cluster and resets on pointer leave', async () => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto(url);
+    const hero = page.locator('.hero');
+    const bounds = await hero.boundingBox();
+    const y = bounds.y + 80;
+    await page.mouse.move(bounds.x + 150, y);
+    await page.waitForFunction(() => document.querySelector('.hero').dataset.pointerMotion === 'active');
+    const firstTile = await hero.locator('.hero-tile[data-lift=high]').evaluate(el => Array.from(el.parentElement.children).indexOf(el));
+    assert.ok(await hero.locator('.hero-tile[data-lift=near]').count() > 0);
+    await page.mouse.move(bounds.x + 410, y);
+    await page.waitForFunction(() => parseFloat(document.querySelector('.hero').style.getPropertyValue('--spot-x')) > 400);
+    assert.notEqual(await hero.locator('.hero-tile[data-lift=high]').evaluate(el => Array.from(el.parentElement.children).indexOf(el)), firstTile);
+    await page.mouse.move(10, 5);
+    await page.waitForFunction(() => !document.querySelector('.hero').dataset.pointerMotion);
+    assert.equal(await hero.locator('.hero-tile[data-lift]').count(), 0);
+  });
+
+  await step('Mobile hero raises tiles on touch and releases on scroll cancellation', async () => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(url);
+    const hero = page.locator('.hero');
+    const bounds = await hero.boundingBox();
+    const touch = { pointerType: 'touch', pointerId: 2, isPrimary: true, clientX: 180, clientY: bounds.y + 70 };
+    await hero.dispatchEvent('pointerdown', touch);
+    await hero.locator('.hero-tile[data-lift=high]').waitFor();
+    await hero.dispatchEvent('pointercancel', touch);
+    await hero.locator('.hero-tile[data-lift=high]').waitFor({ state: 'detached' });
+  });
+
   await step('Home screenshots captured at 390, 768, 1280 and 1440 pixels', async () => {
     for (const width of [390,768,1280,1440]) {
       await page.setViewportSize({ width, height: width < 700 ? 844 : 900 });
