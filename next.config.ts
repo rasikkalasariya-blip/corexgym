@@ -6,9 +6,9 @@ const config: NextConfig = {
   experimental: {
     optimizePackageImports: ['lucide-react'],
     cpus: 2,
-    outputFileTracingIncludes: {
-      '/*': ['./db/migrations/**/*'],
-    },
+  },
+  outputFileTracingIncludes: {
+    '/*': ['./db/migrations/**/*'],
   },
   async headers() {
     return [{ source: '/:path*', headers: [
