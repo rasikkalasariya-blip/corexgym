@@ -74,12 +74,17 @@ function seedDemoClasses(days: string[]) {
 }
 
 export function classes(days = scheduleDays()) {
-  seedDemoClasses(days);
-  return (db().prepare(
-    'SELECT c.*, c.capacity-(SELECT count(*) FROM class_bookings b WHERE b.class_id=c.id AND b.cancelled=0) AS available FROM classes c WHERE date BETWEEN ? AND ? AND demo<=? ORDER BY date, time'
-  ).all(days[0], days.at(-1)!, demo ? 1 : 0) as unknown as ClassSlot[])
-    .map(slot => ({ ...slot, demo: Boolean(slot.demo) }))
-    .filter(slot => slot.demo || isFutureSlot(slot.date, slot.time));
+  try {
+    seedDemoClasses(days);
+    return (db().prepare(
+      'SELECT c.*, c.capacity-(SELECT count(*) FROM class_bookings b WHERE b.class_id=c.id AND b.cancelled=0) AS available FROM classes c WHERE date BETWEEN ? AND ? AND demo<=? ORDER BY date, time'
+    ).all(days[0], days.at(-1)!, demo ? 1 : 0) as unknown as ClassSlot[])
+      .map(slot => ({ ...slot, demo: Boolean(slot.demo) }))
+      .filter(slot => slot.demo || isFutureSlot(slot.date, slot.time));
+  } catch (error) {
+    console.error('Database unavailable while reading classes:', error);
+    return [];
+  }
 }
 
 export type User = { id: string; email: string; name: string; role: 'member' | 'admin' };
